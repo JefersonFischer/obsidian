@@ -2,7 +2,9 @@
 
 Da base ao avançado em **130 sessões de 1 hora**, cerca de **27 semanas** com uma sessão por dia útil. As estimativas são iniciais: ajuste-as depois dos dois primeiros módulos.
 
-Comece pelos mapas: [[Mapa de Fundamentos]], [[Mapa de System Design]] e [[Mapa de IA aplicada]].
+Primeira vez aqui? Leia antes [como estudar por este projeto](COMO-ESTUDAR.md).
+
+Os mapas trazem as notas em ordem: [[Mapa de Fundamentos]], [[Mapa de System Design]] e [[Mapa de IA aplicada]].
 
 ## Para quem é
 
@@ -93,9 +95,9 @@ Usar o cofre e estudar de um jeito que fixa.
 Trabalhar no terminal, versionar código e rodar serviços localmente.
 
 - **Sessões:** 4 · **Pré-requisitos:** 0 · **Mapa:** Fundamentos
-- **Notas, em ordem:** Git, Terminal Linux, Docker básico, Depuração.
+- **Notas, em ordem:** Terminal Linux, Git, Docker básico, Depuração, Projeto - Ambiente de pagamentos.
 - **Ligações principais:** Docker básico → Contêiner; Depuração → Logs.
-- **Projeto:** Repositório da API de pagamentos, com PostgreSQL subindo por Docker Compose.
+- **Projeto:** PostgreSQL da API de pagamentos com Docker Compose e correção de um centavo que some.
 - **Dominado quando:** Resolve um conflito de merge e encontra um bug com breakpoint, sem ajuda.
 
 ### 2. Redes e web

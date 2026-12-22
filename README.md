@@ -4,11 +4,11 @@ Cofre do [Obsidian](https://obsidian.md) para estudar, conectar e relembrar conc
 
 Ele também é um manual para desenvolvedores backend: cada conceito é explicado do zero, com analogia, exemplo em Kotlin e exercício.
 
-**Comece pelo [plano de estudo](PLANO-DE-ESTUDO.md).**
+**Comece por [como estudar por este projeto](COMO-ESTUDAR.md)**, um mapa de 5 minutos. O detalhe de cada módulo está no [plano de estudo](PLANO-DE-ESTUDO.md).
 
 | Trilha | Foco | Momento atual |
 | --- | --- | --- |
-| **Fundamentos** | Redes, concorrência, dados, segurança, arquitetura | Módulo Redes e web pronto |
+| **Fundamentos** | Redes, concorrência, dados, segurança, arquitetura | Módulos 0, 1 e 2 prontos |
 | **System Design** | Escalabilidade, resiliência, casos de fintech | A escrever |
 | **IA aplicada ao desenvolvimento** | Formação em IA do Rodrigo Branas | Módulo Fundamentos das LLMs |
 
@@ -27,7 +27,8 @@ obsidian/
 ├── mapas/           Mapas visuais em Canvas
 ├── templates/       Modelos de nota
 ├── src/             Código dos exemplos, em Kotlin
-└── pom.xml          Configuração do Maven
+├── pom.xml          Configuração do Maven
+└── compose.yaml     Banco de dados local, com Docker
 ```
 
 A pasta indica a origem do assunto. Quem conecta as ideias são os links. Cada trilha tem um mapa com a ordem das notas, como `fundamentos/Mapa de Fundamentos.md`.

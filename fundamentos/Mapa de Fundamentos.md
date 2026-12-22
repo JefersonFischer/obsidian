@@ -6,11 +6,13 @@ tags: []
 
 A base de todo o resto. Siga os módulos em ordem. Links apagados são notas ainda não escritas.
 
-Plano completo: [[PLANO-DE-ESTUDO]]
+Plano completo: [[PLANO-DE-ESTUDO]] · Primeira vez aqui: [[COMO-ESTUDAR]]
 
 ## 0. Como estudar
 
 > Usar o cofre e estudar de um jeito que fixa.
+
+Módulo pronto, para uma única sessão.
 
 1. [[Recuperação ativa]]
 2. [[Repetição espaçada]]
@@ -25,12 +27,16 @@ Plano completo: [[PLANO-DE-ESTUDO]]
 
 > Trabalhar no terminal, versionar código e rodar serviços localmente.
 
-1. [[Git]]
-2. [[Terminal Linux]]
-3. [[Docker básico]]
-4. [[Depuração]]
+Módulo pronto.
 
-**Projeto:** Repositório da API de pagamentos, com PostgreSQL subindo por Docker Compose.
+| Sessão | Estudar |
+| --- | --- |
+| 1 | [[Terminal Linux]] |
+| 2 | [[Git]] |
+| 3 | [[Docker básico]] e parte 1 do [[Projeto - Ambiente de pagamentos]] |
+| 4 | [[Depuração]] e parte 2 do projeto |
+
+**Projeto:** PostgreSQL da API de pagamentos com Docker Compose e correção de um centavo que some.
 
 **Dominado quando:** Resolve um conflito de merge e encontra um bug com breakpoint, sem ajuda.
 
