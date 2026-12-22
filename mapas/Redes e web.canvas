@@ -1,0 +1,218 @@
+{
+  "nodes": [
+    {
+      "id": "n0",
+      "type": "file",
+      "file": "fundamentos/redes-e-web/Modelo cliente-servidor.md",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 200
+    },
+    {
+      "id": "n1",
+      "type": "file",
+      "file": "fundamentos/redes-e-web/Endereço IP e porta.md",
+      "x": 0,
+      "y": 340,
+      "width": 360,
+      "height": 200
+    },
+    {
+      "id": "n2",
+      "type": "file",
+      "file": "fundamentos/redes-e-web/DNS.md",
+      "x": -560,
+      "y": 680,
+      "width": 360,
+      "height": 200
+    },
+    {
+      "id": "n3",
+      "type": "file",
+      "file": "fundamentos/redes-e-web/TCP.md",
+      "x": 0,
+      "y": 680,
+      "width": 360,
+      "height": 200
+    },
+    {
+      "id": "n4",
+      "type": "file",
+      "file": "fundamentos/redes-e-web/UDP.md",
+      "x": 560,
+      "y": 680,
+      "width": 360,
+      "height": 200
+    },
+    {
+      "id": "n5",
+      "type": "file",
+      "file": "fundamentos/redes-e-web/HTTP.md",
+      "x": 0,
+      "y": 1020,
+      "width": 360,
+      "height": 200
+    },
+    {
+      "id": "n6",
+      "type": "file",
+      "file": "fundamentos/redes-e-web/TLS.md",
+      "x": -560,
+      "y": 1020,
+      "width": 360,
+      "height": 200
+    },
+    {
+      "id": "n7",
+      "type": "file",
+      "file": "fundamentos/redes-e-web/Códigos de status HTTP.md",
+      "x": 560,
+      "y": 1020,
+      "width": 360,
+      "height": 200
+    },
+    {
+      "id": "n8",
+      "type": "file",
+      "file": "fundamentos/redes-e-web/Latência e throughput.md",
+      "x": 560,
+      "y": 1360,
+      "width": 360,
+      "height": 200
+    },
+    {
+      "id": "n9",
+      "type": "file",
+      "file": "fundamentos/redes-e-web/Reuso de conexões.md",
+      "x": -560,
+      "y": 1360,
+      "width": 360,
+      "height": 200
+    },
+    {
+      "id": "n10",
+      "type": "file",
+      "file": "fundamentos/redes-e-web/Timeout.md",
+      "x": 0,
+      "y": 1700,
+      "width": 360,
+      "height": 200
+    },
+    {
+      "id": "n11",
+      "type": "file",
+      "file": "fundamentos/redes-e-web/Projeto - Cliente de pagamentos.md",
+      "x": 0,
+      "y": 2040,
+      "width": 360,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "n0",
+      "fromSide": "bottom",
+      "toNode": "n1",
+      "toSide": "top",
+      "label": "localizado por"
+    },
+    {
+      "id": "e1",
+      "fromNode": "n2",
+      "fromSide": "top",
+      "toNode": "n1",
+      "toSide": "bottom",
+      "label": "devolve"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n1",
+      "fromSide": "bottom",
+      "toNode": "n3",
+      "toSide": "top",
+      "label": "identifica conexões"
+    },
+    {
+      "id": "e3",
+      "fromNode": "n3",
+      "fromSide": "right",
+      "toNode": "n4",
+      "toSide": "left",
+      "label": "escolha oposta"
+    },
+    {
+      "id": "e4",
+      "fromNode": "n3",
+      "fromSide": "bottom",
+      "toNode": "n5",
+      "toSide": "top",
+      "label": "transporta"
+    },
+    {
+      "id": "e5",
+      "fromNode": "n3",
+      "fromSide": "bottom",
+      "toNode": "n6",
+      "toSide": "top",
+      "label": "protegido por"
+    },
+    {
+      "id": "e6",
+      "fromNode": "n6",
+      "fromSide": "right",
+      "toNode": "n5",
+      "toSide": "left",
+      "label": "HTTPS"
+    },
+    {
+      "id": "e7",
+      "fromNode": "n5",
+      "fromSide": "right",
+      "toNode": "n7",
+      "toSide": "left",
+      "label": "resultado"
+    },
+    {
+      "id": "e8",
+      "fromNode": "n5",
+      "fromSide": "bottom",
+      "toNode": "n8",
+      "toSide": "top",
+      "label": "medido por"
+    },
+    {
+      "id": "e9",
+      "fromNode": "n6",
+      "fromSide": "bottom",
+      "toNode": "n9",
+      "toSide": "top",
+      "label": "custo evitado por"
+    },
+    {
+      "id": "e10",
+      "fromNode": "n8",
+      "fromSide": "bottom",
+      "toNode": "n10",
+      "toSide": "top",
+      "label": "define o valor"
+    },
+    {
+      "id": "e11",
+      "fromNode": "n9",
+      "fromSide": "bottom",
+      "toNode": "n11",
+      "toSide": "top",
+      "label": "experimento 3"
+    },
+    {
+      "id": "e12",
+      "fromNode": "n10",
+      "fromSide": "bottom",
+      "toNode": "n11",
+      "toSide": "top",
+      "label": "experimentos 1 e 2"
+    }
+  ]
+}

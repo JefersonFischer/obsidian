@@ -1,0 +1,4 @@
+target/
+
+# Estado da janela do Obsidian, pessoal de cada um
+.obsidian/workspace*.json
