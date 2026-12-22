@@ -28,7 +28,7 @@ A imagem é a receita; o contêiner é o bolo pronto. Da mesma receita saem vár
 | Docker Compose | descreve um ou mais serviços em um arquivo |
 
 ## Na prática
-O arquivo `compose.yaml`, na raiz deste repositório, sobe um PostgreSQL:
+O arquivo `exemplos/compose.yaml` sobe um PostgreSQL:
 
 ```yaml
 name: estudos
@@ -54,7 +54,7 @@ volumes:
   dados:
 ```
 
-Com o Docker aberto, na raiz do repositório:
+Com o Docker aberto, dentro da pasta `exemplos/`:
 
 ```bash
 docker compose up -d --wait

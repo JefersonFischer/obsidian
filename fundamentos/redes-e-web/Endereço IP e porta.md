@@ -58,7 +58,7 @@ fun main() {
 }
 ```
 
-Para rodar, na raiz do repositório (`src/main/kotlin/redes/EnderecoIpPorta.kt`):
+Para rodar, dentro da pasta `exemplos/` (`src/main/kotlin/redes/EnderecoIpPorta.kt`):
 
 ```bash
 mvn -q "-Dexemplo=redes.EnderecoIpPorta"

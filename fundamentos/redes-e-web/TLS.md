@@ -55,7 +55,7 @@ fun main() {
 }
 ```
 
-Para rodar, na raiz do repositório (`src/main/kotlin/redes/Tls.kt`):
+Para rodar, dentro da pasta `exemplos/` (`src/main/kotlin/redes/Tls.kt`):
 
 ```bash
 mvn -q "-Dexemplo=redes.Tls"

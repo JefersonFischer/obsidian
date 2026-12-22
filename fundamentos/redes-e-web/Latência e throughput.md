@@ -66,7 +66,7 @@ fun main() {
 }
 ```
 
-Para rodar, na raiz do repositório (`src/main/kotlin/redes/Latencia.kt`):
+Para rodar, dentro da pasta `exemplos/` (`src/main/kotlin/redes/Latencia.kt`):
 
 ```bash
 mvn -q "-Dexemplo=redes.Latencia"

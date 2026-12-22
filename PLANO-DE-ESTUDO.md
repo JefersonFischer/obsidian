@@ -24,7 +24,7 @@ Os mapas trazem as notas em ordem: [[Mapa de Fundamentos]], [[Mapa de System Des
 
 ## Código
 
-Os exemplos e projetos ficam neste repositório, em `src/`, e rodam com Maven e Java 25. Veja "Rodar os exemplos" no [README](README.md).
+Os exemplos e projetos ficam na pasta `exemplos/` e rodam com Maven e Java 25. Veja "Rodar os exemplos" no [README](README.md).
 
 ## A semana
 

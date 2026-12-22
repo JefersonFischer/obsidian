@@ -64,7 +64,7 @@ fun main() {
 }
 ```
 
-Para rodar, na raiz do repositório (`src/main/kotlin/redes/Dns.kt`):
+Para rodar, dentro da pasta `exemplos/` (`src/main/kotlin/redes/Dns.kt`):
 
 ```bash
 mvn -q "-Dexemplo=redes.Dns"

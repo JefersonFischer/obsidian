@@ -26,9 +26,7 @@ obsidian/
 ├── threads/         Linhas de raciocínio que cruzam as trilhas
 ├── mapas/           Mapas visuais em Canvas
 ├── templates/       Modelos de nota
-├── src/             Código dos exemplos, em Kotlin
-├── pom.xml          Configuração do Maven
-└── compose.yaml     Banco de dados local, com Docker
+└── exemplos/        Código dos exercícios: Kotlin, Maven e Docker
 ```
 
 A pasta indica a origem do assunto. Quem conecta as ideias são os links. Cada trilha tem um mapa com a ordem das notas, como `fundamentos/Mapa de Fundamentos.md`.
@@ -76,9 +74,10 @@ Para recapitular um assunto, abra o mapa do módulo, siga os links ou busque por
 
 ## Rodar os exemplos
 
-Tudo roda pelo terminal, na raiz do repositório, sem outra IDE. Você precisa do Maven 3.9 e de um JDK 25 (*Java Development Kit*, kit de desenvolvimento Java) instalados. O projeto localiza o JDK 25 mesmo que o seu Java padrão seja outro.
+Tudo o que é usado nos exercícios fica na pasta `exemplos/` e roda pelo terminal, sem outra IDE. Você precisa do Maven 3.9 e de um JDK 25 (*Java Development Kit*, kit de desenvolvimento Java) instalados. O projeto localiza o JDK 25 mesmo que o seu Java padrão seja outro.
 
 ```bash
+cd exemplos
 mvn -q                               # lista os exemplos
 mvn -q "-Dexemplo=redes.Timeout"     # roda um deles
 ```

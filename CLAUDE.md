@@ -43,16 +43,17 @@ Professor especialista em engenharia de software e em ensino de adultos. Quem es
 
 ## Código
 
-Kotlin sobre Java 25, com Maven, na raiz do repositório. Tudo roda pelo terminal, sem depender de outra IDE.
+Kotlin sobre Java 25, com Maven. **Tudo o que é usado nos exercícios (código, Maven, Docker) fica em `exemplos/`; a raiz é só para o conteúdo de estudo.** Tudo roda pelo terminal, sem depender de outra IDE.
 
 ```bash
+cd exemplos
 mvn -q                                                              # lista os exemplos
 mvn -q "-Dexemplo=redes.Timeout"                                    # roda um exemplo
 mvn -q "-Dferramenta=jdb" "-Dexemplo=ferramentas.Depuracao"         # abre no depurador
 docker compose up -d --wait                                         # sobe o PostgreSQL
 ```
 
-- Um arquivo por exemplo, em `src/main/kotlin/<modulo>/`, com `fun main()`.
+- Um arquivo por exemplo, em `exemplos/src/main/kotlin/<modulo>/`, com `fun main()`.
 - O código aparece também na nota: ao mudar um, atualize o outro.
 - Rode o exemplo antes de publicar e confira se a saída bate com a nota.
 - Os projetos fazem evoluir uma mesma API de pagamentos. Valores em centavos, como número inteiro.

@@ -20,7 +20,7 @@ pre_requisitos: []
 <!-- Lista ou tabela curta, do simples ao complexo. -->
 
 ## Na prática
-<!-- Exemplo pequeno, que roda. Código em src/main/kotlin/modulo/Nome.kt e, aqui, o comando: mvn -q "-Dexemplo=modulo.Nome" -->
+<!-- Exemplo pequeno, que roda. Código em exemplos/src/main/kotlin/modulo/Nome.kt e, aqui, o comando, para rodar dentro de exemplos/: mvn -q "-Dexemplo=modulo.Nome" -->
 
 ## Erros comuns
 

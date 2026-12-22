@@ -12,7 +12,7 @@ pre_requisitos:
 Primeira peça da API de pagamentos que evolui ao longo do plano. Você vai simular um banco parceiro lento e ver, com seus olhos, um débito que "falhou" e aconteceu.
 
 ## Como rodar
-Na raiz deste repositório, pelo terminal. O código está em `src/main/kotlin/redes/ClientePagamentos.kt`.
+Pelo terminal, dentro da pasta `exemplos/`. O código está em `src/main/kotlin/redes/ClientePagamentos.kt`.
 
 ```bash
 mvn -q "-Dexemplo=redes.ClientePagamentos"

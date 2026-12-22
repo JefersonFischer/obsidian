@@ -45,7 +45,7 @@ fun main() {
 }
 ```
 
-Para rodar, na raiz do repositório (`src/main/kotlin/ferramentas/Depuracao.kt`):
+Para rodar, dentro da pasta `exemplos/` (`src/main/kotlin/ferramentas/Depuracao.kt`):
 
 ```bash
 mvn -q "-Dexemplo=ferramentas.Depuracao"

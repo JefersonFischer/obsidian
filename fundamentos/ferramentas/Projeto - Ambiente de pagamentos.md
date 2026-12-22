@@ -15,7 +15,7 @@ Prepara o banco de dados que a API (*Application Programming Interface*, interfa
 ## Parte 1: os dados sobrevivem?
 **Antes de rodar, escreva sua previsão:** a tabela existirá depois do `down`? E depois do `down -v`?
 
-Na raiz do repositório, com o Docker aberto:
+Dentro da pasta `exemplos/`, com o Docker aberto:
 
 ```bash
 docker compose up -d --wait
