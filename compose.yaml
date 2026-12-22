@@ -1,0 +1,21 @@
+name: estudos
+
+services:
+  banco:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: estudos
+      POSTGRES_PASSWORD: estudos   # só para estudo local
+      POSTGRES_DB: pagamentos
+    ports:
+      - "127.0.0.1:5432:5432"      # acessível só pela sua máquina
+    volumes:
+      - dados:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U estudos -d pagamentos"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  dados:

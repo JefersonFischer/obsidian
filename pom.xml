@@ -14,6 +14,8 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <!-- Sem -Dexemplo=..., mostra a lista de exemplos. -->
         <exemplo>Exemplos</exemplo>
+        <!-- jdb no lugar de java abre o exemplo no depurador. -->
+        <ferramenta>java</ferramenta>
     </properties>
 
     <dependencies>
@@ -65,7 +67,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.6.3</version>
                 <configuration>
-                    <executable>java</executable>
+                    <executable>${ferramenta}</executable>
                     <inheritIo>true</inheritIo>
                     <arguments>
                         <argument>-classpath</argument>
